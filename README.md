@@ -112,3 +112,7 @@ it.
 
 BSD-3-Clause, see [LICENSE](LICENSE), like MAME's own drivers. libslirp, which the
 network provider uses, is BSD-3-Clause as well.
+
+## AI assistance
+
+Written with the help of Claude (Anthropic).
